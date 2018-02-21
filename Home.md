@@ -1,0 +1,1 @@
+Welcome to the TF2 Stuff Mod! Be sure to navigate the pages on the sidebar!
