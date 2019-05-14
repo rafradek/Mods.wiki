@@ -8,7 +8,7 @@ So now...
 
 When You will find Saxton Hale in Mann Co. "Building" somewhere near a village, he will be able to sell You at start a Beginner Tour of Duty Ticket for, mostly, Australium bars.
 
-![IMAGE: TourOfDuty_Beginner_Shop](https://imgur.com/CBj0N1B)
+![IMAGE: TourOfDuty_Beginner_Shop](https://imgur.com/CBj0N1B.png)
 
 ## Preparation
 
@@ -38,16 +38,16 @@ To create a Killstreak Kit you need a Kit Fabricator and robot parts listed in i
 For example, to create **Killstreak Kit (+4% damage bonus)** You need **12 Battle-Worn Robot Money Furnace** in inventory.
 Hold fabricator in hand and use it. Should produce 1x Killstreak Kit (+4% damage bonus). 
 
-![IMAGE: KitFabricator_Damage4](https://imgur.com/sIWkhkd)
+![IMAGE: KitFabricator_Damage4](https://imgur.com/sIWkhkd.png)
 
-![IMAGE: KillstreakKit_Damage4](https://imgur.com/OxUUKQw)
+![IMAGE: KillstreakKit_Damage4](https://imgur.com/OxUUKQw.png)
 
 To create higher tier Killstreak Kit (from 4% damage to 5%), hold Specialized Kit Fabricator in hand, have robot parts in inventory and lower tier Killstreak Kit.
 
 
-![IMAGE: SpecKitFabricator_Damage5](https://imgur.com/GfRDvhB)
+![IMAGE: SpecKitFabricator_Damage5](https://imgur.com/GfRDvhB.png)
 
-![IMAGE: SpecKillstreakKit_Damage5](https://imgur.com/jM24Mkp)
+![IMAGE: SpecKillstreakKit_Damage5](https://imgur.com/jM24Mkp.png)
 
 To combine killstreak kit with a weapon, place a tf2 weapon in TF2 Crafting Table with kit You want to add. Note that only one kit may be on one weapon, and applying new kit will destroy previous.
 
