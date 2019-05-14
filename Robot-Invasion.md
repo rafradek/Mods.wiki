@@ -37,12 +37,16 @@ Rewards, waves count and enemies scale with difficulty of Invasion:
 To create a Killstreak Kit you need a Kit Fabricator and robot parts listed in its description in inventory.
 For example, to create **Killstreak Kit (+4% damage bonus)** You need **12 Battle-Worn Robot Money Furnace** in inventory.
 Hold fabricator in hand and use it. Should produce 1x Killstreak Kit (+4% damage bonus). 
+
 ![IMAGE: KitFabricator_Damage4](https://imgur.com/sIWkhkd)
+
 ![IMAGE: KillstreakKit_Damage4](https://imgur.com/OxUUKQw)
 
 To create higher tier Killstreak Kit (from 4% damage to 5%), hold Specialized Kit Fabricator in hand, have robot parts in inventory and lower tier Killstreak Kit.
 
+
 ![IMAGE: SpecKitFabricator_Damage5](https://imgur.com/GfRDvhB)
+
 ![IMAGE: SpecKillstreakKit_Damage5](https://imgur.com/jM24Mkp)
 
 To combine killstreak kit with a weapon, place a tf2 weapon in TF2 Crafting Table with kit You want to add. Note that only one kit may be on one weapon, and applying new kit will destroy previous.
